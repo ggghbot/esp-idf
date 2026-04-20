@@ -29,6 +29,7 @@ API 指南
    file-system-considerations
    :esp32s3: flash_psram_config
    hardware-abstraction
+   register-component-plan
    :CONFIG_IDF_TARGET_ARCH_XTENSA: hlinterrupts
    jtag-debugging/index
    kconfig/index
